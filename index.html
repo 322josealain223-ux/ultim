@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helado Exótico Flor del Dragón - El Placer Saludable de Bolivia</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Pacifico&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            /* Paleta de Colores inspirada en la Pitahaya */
+            --color-principal: #FF4081; /* Rosa Vibrante (Dragon Fruit) */
+            --color-secundario: #880E4F; /* Borgoña Oscuro */
+            --color-fondo: #FFF8F9; /* Fondo muy claro */
+            --color-acento: #4CAF50; /* Verde para llamada a la acción */
+            --color-texto: #333333;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.7;
+        }
+        
+        /* HEADER y TITULARES */
+        header {
+            background-color: var(--color-principal);
+            background-image: linear-gradient(135deg, #FF4081 0%, #E91E63 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+        header h1 {
+            font-family: 'Pacifico', cursive; /* Fuente elegante para el título */
+            font-size: 4.5em;
+            margin: 0;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+        header p {
+            font-size: 1.3em;
+            font-weight: 600; /* Se mantiene para el subtítulo */
+        }
+
+        /* CONTENEDOR PRINCIPAL */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+        }
+        
+        /* SECCIONES Y TARJETAS */
+        section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            border-left: 5px solid var(--color-principal); 
+        }
+        
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5em;
+            color: var(--color-secundario);
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid var(--color-principal);
+            display: inline-block;
+            width: auto;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+        h3 {
+            color: var(--color-principal);
+            border-bottom: 2px dashed #FFCDD2;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+
+        /* --- SECCIÓN 1: ALTERNATIVA SALUDABLE --- */
+        .alternativa-saludable {
+            text-align: center; 
+        }
+        .alternativa-saludable p:first-of-type {
+            font-size: 1.2em;
+            font-weight: 400; /* CAMBIADO de 600 a 400 */
+            color: var(--color-secundario);
+        }
+
+        /* Botón de llamada a la acción */
+        .btn-probar {
+            display: block;
+            width: fit-content;
+            margin: 30px auto 10px;
+            padding: 18px 40px;
+            background-color: var(--color-acento); 
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 30px;
+            font-weight: 400; /* CAMBIADO de 800 a 400 */
+            font-size: 1.4em;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 10px rgba(76, 175, 80, 0.4);
+            border: none;
+        }
+        .btn-probar:hover {
+            background-color: #388E3C;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(76, 175, 80, 0.6);
+        }
+        
+        /* --- SECCIÓN 2: RECETARIO --- */
+        #recetario {
+            background-color: #F8E0F2; 
+            border-left-color: var(--color-secundario);
+            text-align: center;
+        }
+        .recetario table {
+            width: 80%;
+            margin: 20px auto;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .recetario th, .recetario td {
+            padding: 12px;
+            text-align: center;
+            border: none;
+        }
+        .recetario th {
+            background-color: var(--color-principal);
+            color: white;
+            font-weight: 400; /* CAMBIADO de 800 a 400 */
+        }
+        .recetario tr:nth-child(even) {
+            background-color: #f7f7f7;
+        }
+        
+        /* Estilos de los Pasos de Preparación y Galería */
+        .proceso-completo {
+            margin-top: 30px;
+        }
+        .galeria-pasos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; 
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .paso-item {
+            width: 220px;
+            text-align: center;
+        }
+        .paso-item p {
+            font-weight: 400; /* CAMBIADO de 600 a 400 */
+            color: var(--color-secundario);
+            background-color: #FFECF4;
+            padding: 10px 5px;
+            border-radius: 5px;
+            min-height: 45px; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9em;
+        }
+        .foto-placeholder {
+            width: 100%; 
+            height: 180px;
+            background-color: #F48FB1;
+            border: 5px solid var(--color-principal);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 400; /* CAMBIADO de 800 a 400 */
+            font-size: 1.1em;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+            cursor: pointer;
+            transition: all 0.4s ease;
+            margin-bottom: 10px;
+            transform: rotate(1deg); 
+        }
+        .foto-placeholder:hover {
+            transform: scale(1.05) rotate(0deg);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* --- SECCIÓN 3: VALOR NUTRICIONAL --- */
+        .nutricional table {
+            width: 90%;
+            margin: 20px auto;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        .nutricional th, .nutricional td {
+            padding: 15px;
+            text-align: left;
+        }
+        .nutricional th {
+            background-color: #00BCD4; 
+            color: white;
+            font-weight: 400; /* CAMBIADO de 600 a 400 */
+            text-transform: uppercase;
+        }
+        .nutricional tr:nth-child(even) {
+            background-color: #E0F7FA;
+        }
+        .resaltado {
+            font-size: 1.1em;
+            font-style: italic;
+            text-align: center;
+            margin-top: 20px;
+            color: var(--color-secundario);
+            border-top: 1px dashed #FFCDD2;
+            padding-top: 15px;
+        }
+        
+        /* --- SECCIÓN 5: CONTÁCTANOS --- */
+        #contactanos {
+            background-color: #E3F2FD; 
+            border-left-color: #2196F3;
+            text-align: center;
+            padding: 50px 30px;
+        }
+        #contactanos h2 {
+            color: #2196F3;
+            border-bottom: 3px solid #BBDEFB;
+        }
+        .contacto-info p {
+            font-size: 1.2em;
+            margin: 15px 0;
+        }
+        .contacto-info strong {
+            /* Eliminado: font-weight: bold; para quitar negrita */
+        }
+        .rrss {
+            margin-top: 25px;
+        }
+        .rrss a {
+            color: var(--color-principal);
+            text-decoration: none;
+            font-weight: 400; /* CAMBIADO de 800 a 400 */
+            margin: 0 20px;
+            font-size: 1.3em;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .rrss a:hover {
+            background-color: #FFCDD2;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: var(--color-secundario);
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+            font-size: 1em;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Helado Exótico Flor del Dragón </h1>
+        <p>Una Propuesta Artesanal, Saludable y Boliviana a base de Pitahaya 🇧🇴</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="alternativa-saludable" id="introduccion">
+            <h2>🍦 Alternativa Saludable y Natural</h2>
+            <p>El consumo de helados tradicionales en Bolivia está asociado a productos altos en azúcar y grasas. ¡Es hora de un cambio que tu cuerpo agradecerá! Nuestro Helado Exótico Flor del Dragón es la respuesta a la necesidad de alternativas de heladería saludable que no sacrifiquen el placer y el sabor.</p>
+            
+            <p>Este proyecto nace para elaborar un helado artesanal, nutritivo y que promueve el consumo de frutas cultivadas en Bolivia. La Pitahaya o Fruta del Dragón es una joya exótica, vibrante, dulce y refrescante, considerada una superfruta por su riqueza en Vitamina C, fibra y antioxidantes.</p>
+            
+            <p>Nuestro helado combina el sabor exótico con un proceso totalmente artesanal, resultando en un producto de color natural rosado/morado intenso y una textura inigualablemente cremosa. ¡Placer, Nutrición y Apoyo a Productores Bolivianos en cada cucharada!</p>
+            
+            <a href="#contactanos" class="btn-probar">¡¿QUIERES PROBARLO?! PÍDELO AQUÍ</a>
+
+        </section>
+
+        <section class="recetario" id="recetario">
+            <h2>✨ Recetario y Proceso: La Magia Artesanal Paso a Paso</h2>
+            <p>Te mostramos la sencillez de un sabor extraordinario. Este es el proceso que garantiza la calidad y el sabor inigualable de nuestro Helado Exótico:</p>
+
+            <h3>1. Ingredientes Clave (Para 4 porciones)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ingrediente</th>
+                        <th>Cantidad</th>
+                        <th>Notas</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pitahaya fresca (roja o amarilla)</td>
+                        <td>1 grande o 2 medianas</td>
+                        <td>Asegúrate de que esté madura para un dulzor natural.</td>
+                    </tr>
+                    <tr>
+                        <td>Leche natural</td>
+                        <td>1/4 taza (60 ml)</td>
+                        <td>La leche es esencial para la cremosidad artesanal.</td>
+                    </tr>
+                    <tr>
+                        <td>Endulzante (Azúcar o Stevia)</td>
+                        <td>1 a 2 Cucharadas (o al gusto)</td>
+                        <td>Añade de forma progresiva hasta lograr el dulzor deseado.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>2. Proceso de Elaboración  📸</h3>
+            <div class="proceso-completo">
+                <div class="galeria-pasos">
+                    <div class="paso-item">
+                        <div class="foto-placeholder" onclick="alert('Aquí iría la foto de la Pitahaya Cortada y Congelándose.')" style="background-color: transparent;">
+                            <img src="img1.png" alt="pitahaya cortada para congelar" style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px;">
+                        </div>
+                        <p>🔪 Preparación y Congelación Base: Corta la pitahaya y congélala para la textura sedosa.</p>
+                    </div>
+
+                    <div class="paso-item">
+                        <div class="foto-placeholder" onclick="alert('Aquí iría la foto del Licuado Mágico (Pitahaya, Leche, Azúcar en licuadora).')" style="background-color: transparent;">
+                            <img src="img2.png" alt="Mezclando pitahaya congelada en licuadora" style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px;">
+                        </div>
+                        <p>🌪️ Licuado Mágico: Mezcla la fruta congelada con el endulzante y la leche hasta obtener una crema.</p>
+                    </div>
+
+                    <div class="paso-item">
+                        <div class="foto-placeholder" onclick="alert('Aquí iría la foto de la mezcla de helado en el congelador.')" style="background-color: transparent;">
+                            <img src="img3.png" alt="Mezcla de helado reposando en el congelador" style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px;">
+                        </div>
+                        <p>🧊 Congelación Final: Reposo de la mezcla por 3 a 4 horas a -18 °C para alcanzar la consistencia perfecta.</p>
+                    </div>
+
+                    <div class="paso-item">
+                        <div class="foto-placeholder" onclick="alert('Aquí iría la foto del Helado Exótico Flor del Dragón Servido y Decorado.')" style="background-color: transparent;">
+                            <img src="img4.png" alt="Helado de Pitahaya servido en una copa con decoración" style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px;">
+                        </div>
+                        <p>🎉 ¡Y Está Listo para Disfrutarse! Sírvelo en copa, con toppings de fruta fresca o granola.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="nutricional">
+            <h2>💪 Valor Nutricional de la Pitahaya (Superfruta)</h2>
+            <p>La Pitahaya es la base de nuestro producto por sus increíbles beneficios. Es una superfruta que te permite disfrutar de un postre sin culpa:</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nutriente Destacado</th>
+                        <th>Beneficio Clave</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Vitamina C</td>
+                        <td>Poderoso antioxidante que fortalece tu sistema inmunológico.</td>
+                    </tr>
+                    <tr>
+                        <td>Fibra</td>
+                        <td>Mejora la digestión, promueve la saciedad y apoya la salud intestinal.</td>
+                    </tr>
+                    <tr>
+                        <td>Antioxidantes</td>
+                        <td>Lucha contra los radicales libres y el envejecimiento celular.</td>
+                    </tr>
+                    <tr>
+                        <td>Bajo en Azúcares (Opción Stevia)</td>
+                        <td>Alternativa ideal para un bajo índice glucémico.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="resaltado">Combinamos el placer del helado con un verdadero aporte nutricional. Un postre que te cuida.</p>
+        </section>
+        
+        <section id="contactanos">
+            <h2>📍 Contáctanos y Haz tu Pedido</h2>
+            <p class="contacto-info">¡Estamos listos para endulzar tu vida de forma saludable! Contáctanos para pedidos, información sobre ferias escolares y puntos de venta.</p>
+            
+            <div class="contacto-info">
+                <p>Ubicación Principal: Zona Villa Victoria, La Paz - Bolivia</p>
+                <p>📲 Pedidos y Consultas (WhatsApp): <a href="tel:+591XXX-XXX" style="color:#2196F3; font-weight:400; font-size:1.4em;">+591 69893606</a></p>
+                <p>📧 Correo Electrónico: <a href="mailto:heladoflordeldragon@ejemplo.com">322josealain223@gmail.com</a></p>
+            
+            <p class="nota" style="margin-top: 20px;">*Consulta nuestra página web regularmente para conocer los eventos y ubicaciones de nuestras degustaciones.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Helado Exótico Flor del Dragón | Innovación Artesanal Boliviana con Pitahaya 🇧🇴</p>
+        <p>Desarrollado con pasión en Visual Studio Code. © 2025</p>
+    </footer>
+
+</body>
+</html>
